@@ -1,8 +1,13 @@
 { pkgs, ... }: {
-  imports = [ 
+  imports = [
+    # Apps
     ./home/browser/librewolf.nix
+    # Development
     ./home/dev/zed.nix
     ./home/dev/git.nix
+    ./home/dev/claude-code.nix
+    ./home/dev/dbdelve.nix
+    # ...Environment?
     ./home/gnome.nix
   ];
   home.stateVersion = "26.11";
