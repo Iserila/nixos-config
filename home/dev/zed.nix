@@ -2,6 +2,6 @@
   programs.zed-editor = {
     enable = true;
     extensions = [ "nix" "sql" ];
-    extraPackages = with pkgs; [ nixd ruff basedpyright ];
+    extraPackages = with pkgs; [ nil nixd ruff basedpyright ];
   };
 }
