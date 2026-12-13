@@ -99,6 +99,9 @@
   # Install firefox.
   programs.firefox.enable = true;
 
+  # nix-ld lets binaries run
+  programs.nix-ld.enable = true;
+
   # neovim
   programs.neovim = {
     enable = true;
