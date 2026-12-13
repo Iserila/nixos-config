@@ -7,12 +7,14 @@
     ./home/dev/git.nix
     ./home/dev/claude-code.nix
     ./home/dev/dbdelve.nix
+    # Media
+    ./home/media/sonora.nix
     # ...Environment?
     ./home/gnome.nix
   ];
   home.stateVersion = "26.11";
 
   home.packages = with pkgs; [
-    ripgrep fd eza bat nerd-fonts.jetbrains-mono
+    ripgrep fd eza bat nerd-fonts.jetbrains-mono obsidian
   ];
 }
