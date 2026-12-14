@@ -8,10 +8,15 @@
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
+      ./school/eduroam.nix
+      ./gaming/steam.nix
     ];
 
   # Use the systemd-boot EFI boot loader.
-  boot.loader.systemd-boot.enable = true;
+  boot.loader.systemd-boot = {
+    enable = true;
+    configurationLimit = 10;
+  };
   boot.loader.efi.canTouchEfiVariables = true;
 
   networking.hostName = "sakura"; # Define your hostname.
@@ -39,6 +44,11 @@
   };
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
+  nix.gc = {
+    automatic = true;
+    dates = "weekly";
+    options = "--delete-older-than 14d";
+  };
   environment.systemPackages = with pkgs; [ git neovim pciutils usbutils ];
   zramSwap.enable = true;
 
