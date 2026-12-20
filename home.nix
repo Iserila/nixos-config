@@ -9,6 +9,8 @@
     ./home/dev/dbdelve.nix
     # Media
     ./home/media/sonora.nix
+    # Shell
+    ./home/shell/fastfetch.nix
     # Social
     ./home/social/vesktop.nix
     # ...Environment?
