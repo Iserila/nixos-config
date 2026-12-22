@@ -7,19 +7,29 @@
   inputs.dbdelve.url = "github:ShayanAbbas1/dbdelve";
   inputs.sonora.url = "github:sonorahq/sonora/stable";
 
-  outputs = { nixpkgs, home-manager, firefox-addons, ... }@inputs: {
-    nixosConfigurations.sakura = nixpkgs.lib.nixosSystem {
-      modules = [
-        ./configuration.nix
-        home-manager.nixosModules.home-manager
-        {
-          home-manager.useGlobalPkgs = true;
-          home-manager.useUserPackages = true;
-          home-manager.backupFileExtension = "backup";
-          home-manager.extraSpecialArgs = { inherit inputs; inherit firefox-addons; };
-          home-manager.users.iserila = import ./home.nix;
-        }
-      ];
+  outputs =
+    {
+      nixpkgs,
+      home-manager,
+      firefox-addons,
+      ...
+    }@inputs:
+    {
+      nixosConfigurations.sakura = nixpkgs.lib.nixosSystem {
+        modules = [
+          ./hosts/sakura
+          home-manager.nixosModules.home-manager
+          {
+            home-manager.useGlobalPkgs = true;
+            home-manager.useUserPackages = true;
+            home-manager.backupFileExtension = "backup";
+            home-manager.extraSpecialArgs = {
+              inherit inputs;
+              inherit firefox-addons;
+            };
+            home-manager.users.iserila = import ./home.nix;
+          }
+        ];
+      };
     };
-  };
 }
