@@ -1,11 +1,13 @@
 { pkgs, ... }: {
   imports = [
     # Apps
+    ./home/apps.nix
     ./home/browser/librewolf.nix
     # Development
     ./home/dev/zed.nix
     ./home/dev/git.nix
     ./home/dev/claude-code.nix
+    ./home/dev/direnv.nix
     ./home/dev/dbdelve.nix
     # Media
     ./home/media/sonora.nix
