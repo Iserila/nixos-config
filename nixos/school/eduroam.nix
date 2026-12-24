@@ -15,6 +15,7 @@
   environment.systemPackages = [
     (pkgs.writeShellApplication {
       name = "eduroam-fix";
+      runtimeInputs = with pkgs; [ coreutils networkmanager ];
       text = ''
         src="$HOME/.var/app/app.eduroam.geteduroam/data/geteduroam"
         dst=/etc/wpa_supplicant/eduroam

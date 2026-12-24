@@ -1,6 +1,6 @@
-{ pkgs, firefox-addons, ... }:
+{ pkgs, inputs, ... }:
 let
-  addons = firefox-addons.packages.${pkgs.stdenv.hostPlatform.system};
+  addons = inputs.firefox-addons.packages.${pkgs.stdenv.hostPlatform.system};
 in {
   programs.librewolf = {
     enable = true;

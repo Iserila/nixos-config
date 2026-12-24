@@ -12,6 +12,7 @@
     # Media
     ./home/media/sonora.nix
     # Shell
+    ./home/shell/bash.nix
     ./home/shell/fastfetch.nix
     # Social
     ./home/social/vesktop.nix

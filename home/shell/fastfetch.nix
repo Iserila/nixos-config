@@ -21,10 +21,8 @@
     modules = [ "title" "os" "kernel" "uptime" "memory" ];
   };
 
-  programs.bash = {
-    enable = true;
-    initExtra = lib.mkAfter ''
-      fastfetch -c "$HOME/.config/fastfetch/small.jsonc"
-    '';
-  };
+  # Show the small version in every new interactive shell
+  programs.bash.initExtra = lib.mkAfter ''
+    fastfetch -c "$HOME/.config/fastfetch/small.jsonc"
+  '';
 }
