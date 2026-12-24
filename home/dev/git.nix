@@ -6,7 +6,10 @@
       user.email = "me@iserila.com";
       init.defaultBranch = "main";
     };
-    ignores = [ ".venv" ".direnv" ];
+    ignores = [
+      ".venv"
+      ".direnv"
+    ];
     includes = [
       {
         condition = "gitdir:~/school/";

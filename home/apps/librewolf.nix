@@ -1,7 +1,8 @@
 { pkgs, inputs, ... }:
 let
   addons = inputs.firefox-addons.packages.${pkgs.stdenv.hostPlatform.system};
-in {
+in
+{
   programs.librewolf = {
     enable = true;
     settings = {
@@ -23,9 +24,13 @@ in {
 
     profiles.default = {
       id = 0;
-      extensions.packages = with addons; [ bitwarden sidebery darkreader ];
+      extensions.packages = with addons; [
+        bitwarden
+        sidebery
+        darkreader
+      ];
       userChrome = ''
-	* { border-radius: 0 !important; }
+        * { border-radius: 0 !important; }
         :root:has(#sidebar-box[sidebarcommand*="3c078156-979c-498b-8990-85f7987dd929"]) {
           #TabsToolbar { visibility: collapse !important; }
           #sidebar-panel-header, #sidebar-header, #sidebar-main, #sidebar-splitter {

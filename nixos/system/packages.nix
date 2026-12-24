@@ -1,6 +1,10 @@
 { pkgs, ... }:
 {
-  environment.systemPackages = with pkgs; [ git pciutils usbutils ];
+  environment.systemPackages = with pkgs; [
+    git
+    pciutils
+    usbutils
+  ];
 
   programs.neovim = {
     enable = true;
