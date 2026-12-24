@@ -14,6 +14,8 @@
     ./dev/git.nix
     ./dev/zed.nix
 
+    ./hardware/tablet.nix
+
     ./shell/bash.nix
     ./shell/cli.nix
     ./shell/fastfetch.nix
