@@ -1,16 +1,12 @@
 # OpenTabletDriver presets
 #
-# Linked straight to the files in this repo (not copied into the Nix store),
-# so saving a preset in the OTD app writes back here and shows up in git.
+# The whole Presets folder is linked straight to ./tablet in this repo (not
+# copied into the Nix store), so saving or creating a preset in the OTD app
+# writes here and shows up in git. The folder is linked rather than each file
+# because OTD replaces preset files on save, which would break per-file links.
 # Assumes repo lives at ~/nixos-config.
 { config, ... }:
-let
-  repo = "${config.home.homeDirectory}/nixos-config";
-  link = name: {
-    "OpenTabletDriver/Presets/${name}".source =
-      config.lib.file.mkOutOfStoreSymlink "${repo}/home/hardware/tablet/${name}";
-  };
-in
 {
-  xdg.configFile = link "otd-drawing.json" // link "otd-osu.json";
+  xdg.configFile."OpenTabletDriver/Presets".source =
+    config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos-config/home/hardware/tablet";
 }
