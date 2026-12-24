@@ -10,24 +10,11 @@
   inputs.sonora.inputs.nixpkgs.follows = "nixpkgs";
 
   outputs =
-    {
-      nixpkgs,
-      home-manager,
-      ...
-    }@inputs:
+    { nixpkgs, ... }@inputs:
     {
       nixosConfigurations.sakura = nixpkgs.lib.nixosSystem {
-        modules = [
-          ./hosts/sakura
-          home-manager.nixosModules.home-manager
-          {
-            home-manager.useGlobalPkgs = true;
-            home-manager.useUserPackages = true;
-            home-manager.backupFileExtension = "backup";
-            home-manager.extraSpecialArgs = { inherit inputs; };
-            home-manager.users.iserila = import ./home.nix;
-          }
-        ];
+        specialArgs = { inherit inputs; };
+        modules = [ ./hosts/sakura ];
       };
     };
 }

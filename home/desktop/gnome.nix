@@ -5,14 +5,14 @@ let
     blur-my-shell
     clipboard-indicator
   ];
-  wallpaper = "file://${../wallpapers/moon-in-sky.png}";
+  wallpaper = "file://${../../wallpapers/moon-in-sky.png}";
 in
 {
   home.packages = extensions;
 
   # Expose folder to GNOME settings
   xdg.dataFile."backgrounds" = {
-    source = ../wallpapers;
+    source = ../../wallpapers;
     recursive = true;
   };
 

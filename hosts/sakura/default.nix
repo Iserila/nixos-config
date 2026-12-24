@@ -1,21 +1,8 @@
-{ ... }:
 {
   imports = [
     ./hardware-configuration.nix
     ./nvidia.nix
-
-    ../../nixos/boot.nix
-    ../../nixos/nix.nix
-    ../../nixos/locale.nix
-    ../../nixos/audio.nix
-    ../../nixos/users.nix
-    ../../nixos/packages.nix
-    ../../nixos/desktop/gnome.nix
-    ../../nixos/desktop/printing.nix
-    ../../nixos/desktop/flatpak.nix
-    ../../nixos/gaming/steam.nix
-    ../../nixos/hardware/tablet.nix
-    ../../nixos/school/eduroam.nix
+    ../../nixos
   ];
 
   networking.hostName = "sakura";

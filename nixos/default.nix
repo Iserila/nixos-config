@@ -1,0 +1,20 @@
+{
+  imports = [
+    ./apps/steam.nix
+
+    ./desktop/flatpak.nix
+    ./desktop/gnome.nix
+    ./desktop/printing.nix
+
+    ./hardware/tablet.nix
+
+    ./system/audio.nix
+    ./system/boot.nix
+    ./system/eduroam.nix
+    ./system/home-manager.nix
+    ./system/locale.nix
+    ./system/nix.nix
+    ./system/packages.nix
+    ./system/users.nix
+  ];
+}
