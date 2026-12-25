@@ -16,7 +16,7 @@
     ./dev/git.nix
     ./dev/zed.nix
 
-    ./hardware/tablet.nix
+    ./hardware/tablet
 
     ./shell/bash.nix
     ./shell/cli.nix
