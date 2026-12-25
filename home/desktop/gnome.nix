@@ -21,6 +21,11 @@ in
       color-scheme = "prefer-dark";
       accent-color = "pink";
       enable-hot-corners = false;
+      show-battery-percentage = true;
+    };
+
+    "org/gnome/desktop/peripherals/mouse" = {
+      speed = -0.5;
     };
 
     "org/gnome/desktop/background" = {
