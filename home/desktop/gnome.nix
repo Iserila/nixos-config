@@ -4,6 +4,7 @@ let
     appindicator
     blur-my-shell
     clipboard-indicator
+    user-themes # Needed for Stylix's shell theme
   ];
   wallpaper = "file://${../../wallpapers/moon-in-sky.png}";
 in
@@ -26,12 +27,6 @@ in
 
     "org/gnome/desktop/peripherals/mouse" = {
       speed = -0.5;
-    };
-
-    "org/gnome/desktop/background" = {
-      picture-uri = wallpaper;
-      picture-uri-dark = wallpaper;
-      picture-options = "zoom";
     };
 
     "org/gnome/desktop/screensaver" = {

@@ -4,6 +4,8 @@
   inputs.home-manager.inputs.nixpkgs.follows = "nixpkgs";
   inputs.firefox-addons.url = "gitlab:rycee/nur-expressions?dir=pkgs/firefox-addons";
   inputs.firefox-addons.inputs.nixpkgs.follows = "nixpkgs";
+  inputs.stylix.url = "github:nix-community/stylix/release-26.11";
+  inputs.stylix.inputs.nixpkgs.follows = "nixpkgs";
   inputs.dbdelve.url = "github:ShayanAbbas1/dbdelve";
   inputs.dbdelve.inputs.nixpkgs.follows = "nixpkgs";
   inputs.sonora.url = "github:sonorahq/sonora/stable";

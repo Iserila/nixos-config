@@ -5,6 +5,7 @@
     ./desktop/flatpak.nix
     ./desktop/gnome.nix
     ./desktop/printing.nix
+    ./desktop/theme.nix
 
     ./hardware/tablet.nix
 

@@ -1,3 +1,8 @@
 {
-  programs.vesktop.enable = true;
+  programs.vesktop = {
+    enable = true;
+
+    # Merge instead of replace
+    vencord.mutableSettings = true;
+  };
 }

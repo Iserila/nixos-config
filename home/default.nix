@@ -6,8 +6,9 @@
     ./apps/sonora.nix
     ./apps/vesktop.nix
 
-    ./desktop/fonts.nix
+    ./desktop/default-apps.nix
     ./desktop/gnome.nix
+    ./desktop/theme.nix
 
     ./dev/claude-code.nix
     ./dev/dbdelve.nix
