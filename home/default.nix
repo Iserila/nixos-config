@@ -1,6 +1,7 @@
 {
   imports = [
     ./apps/packages.nix
+    ./apps/krita.nix
     ./apps/librewolf.nix
     ./apps/sonora.nix
     ./apps/vesktop.nix
