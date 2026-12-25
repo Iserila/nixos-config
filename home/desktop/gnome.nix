@@ -1,12 +1,17 @@
 { pkgs, ... }:
 let
-  extensions = with pkgs.gnomeExtensions; [
-    appindicator
-    blur-my-shell
-    clipboard-indicator
-    headsetcontrol
-    user-themes # Needed for Stylix's shell theme
-  ];
+  extensions =
+    with pkgs.gnomeExtensions;
+    [
+      appindicator
+      blur-my-shell
+      clipboard-indicator
+      headsetcontrol
+      user-themes # Needed for Stylix's shell theme
+    ]
+    ++ [
+      (pkgs.callPackage ./extensions/restart-to-windows { })
+    ];
   wallpaper = "file://${../../wallpapers/moon-in-sky.png}";
 in
 {
@@ -51,6 +56,7 @@ in
     "org/gnome/shell" = {
       disable-user-extensions = false;
       enabled-extensions = map (e: e.extensionUuid) extensions;
+      always-show-log-out = true;
     };
 
     # Defaults to /usr/local/bin/headsetcontrol, which doesn't exist on NixOS

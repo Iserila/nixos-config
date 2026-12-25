@@ -1,0 +1,6 @@
+{
+  "uuid": "restart-to-windows@nixos-config",
+  "name": "Restart to Windows",
+  "description": "Adds \"Restart to Windows…\" to the power menu.",
+  "shell-version": ["51"]
+}

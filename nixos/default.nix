@@ -19,5 +19,6 @@
     ./system/nix.nix
     ./system/packages.nix
     ./system/users.nix
+    ./system/windows.nix
   ];
 }
