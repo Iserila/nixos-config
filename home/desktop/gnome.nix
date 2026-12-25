@@ -4,6 +4,7 @@ let
     appindicator
     blur-my-shell
     clipboard-indicator
+    headsetcontrol
     user-themes # Needed for Stylix's shell theme
   ];
   wallpaper = "file://${../../wallpapers/moon-in-sky.png}";
@@ -50,6 +51,13 @@ in
     "org/gnome/shell" = {
       disable-user-extensions = false;
       enabled-extensions = map (e: e.extensionUuid) extensions;
+    };
+
+    # Defaults to /usr/local/bin/headsetcontrol, which doesn't exist on NixOS
+    "org/gnome/shell/extensions/HeadsetControl" = {
+      headsetcontrol-executable = "${pkgs.headsetcontrol}/bin/headsetcontrol";
+      # Only the tile in the quick settings menu, no icon in the top bar
+      show-systemindicator = false;
     };
   };
 }

@@ -7,6 +7,8 @@
     ./desktop/printing.nix
     ./desktop/theme.nix
 
+    ./hardware/firmware.nix
+    ./hardware/peripherals.nix
     ./hardware/tablet.nix
 
     ./system/audio.nix
