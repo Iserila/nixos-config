@@ -1,5 +1,6 @@
 {
   imports = [
+    ./apps/obs.nix
     ./apps/steam.nix
 
     ./desktop/flatpak.nix

@@ -5,6 +5,11 @@
   programs.solaar.enable = true;
 
   # SteelSeries Arctis Nova 7
-  services.udev.packages = [ pkgs.headsetcontrol ];
   environment.systemPackages = [ pkgs.headsetcontrol ];
+
+  # Device access without root
+  services.udev.packages = with pkgs; [
+    headsetcontrol
+    trezor-udev-rules
+  ];
 }
