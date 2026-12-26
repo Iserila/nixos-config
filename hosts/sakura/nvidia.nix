@@ -5,6 +5,10 @@
   hardware.nvidia = {
     modesetting.enable = true;
     open = true;
+    powerManagement = {
+      enable = true; # save VRAM across suspend
+      finegrained = true; # power off dGPU when nothing uses it
+    };
     prime = {
       offload.enable = true;
       offload.enableOffloadCmd = true;
