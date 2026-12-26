@@ -6,6 +6,7 @@
     ./apps/sonora.nix
     ./apps/vesktop.nix
 
+    ./desktop/console.nix
     ./desktop/default-apps.nix
     ./desktop/gnome.nix
     ./desktop/theme.nix
