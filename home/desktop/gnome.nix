@@ -12,7 +12,6 @@ let
     ++ [
       (pkgs.callPackage ./extensions/restart-to-windows { })
     ];
-  wallpaper = "file://${../../wallpapers/moon-in-sky.png}";
 in
 {
   home.packages = extensions;
@@ -33,11 +32,6 @@ in
 
     "org/gnome/desktop/peripherals/mouse" = {
       speed = -0.5;
-    };
-
-    "org/gnome/desktop/screensaver" = {
-      picture-uri = wallpaper;
-      picture-options = "zoom";
     };
 
     "org/gnome/settings-daemon/plugins/power" = {
