@@ -1,11 +1,12 @@
-{ pkgs, ... }: {
+{ pkgs, unstable, ... }: {
   home.packages = with pkgs; [
     anki
     fractal
     obsidian
-    osu-lazer-bin
     pika-backup
     prismlauncher
     thunderbird
+    # Online play rejects outdated clients
+    unstable.osu-lazer-bin
   ];
 }

@@ -1,7 +1,8 @@
-{ pkgs, ... }:
+{ pkgs, unstable, ... }:
 {
   programs.zed-editor = {
     enable = true;
+    package = unstable.zed-editor;
 
     extensions = [
       # Languages
