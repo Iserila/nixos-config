@@ -54,6 +54,7 @@
       debugger.button = false;
       outline_panel.button = false;
 
+      project_panel.hide_root = true;
       git_panel.tree_view = true;
       diff_view_style = "unified";
     };
